@@ -2,7 +2,7 @@
 
 This project is an API test automation framework built with Rest Assured and a layered architecture.
 
-**Project Type:** API Test Automation
+**Project Type:** API Test Automation  
 **Tested API:** apilayer Currency Data API (https://api.apilayer.com)
 
 ## Project Description
@@ -37,7 +37,7 @@ CurrencyApiTests/
 │  └─ test/
 │     └─ java/
 │        ├─ base/
-│        │   └─ BaseTest.java           - Base setup (RequestSpecification, logging)
+│        │   └─ BaseTest.java           - Base setup (RequestSpecification)
 │        │
 │        ├─ data/
 │        │   └─ TestData.java          - Test input data (params, dates, cases)
@@ -62,7 +62,7 @@ CurrencyApiTests/
 
 **1.** Clone repository:
 ```Bash
-git clone <your-repo-url>
+git clone https://github.com/Star0vSky/CurrencyApiTestsRestAssured
 cd CurrencyApiTests
 ```
 **2.** Install dependencies:
